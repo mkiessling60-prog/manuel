@@ -1,0 +1,12 @@
+{
+  "versionCode": 6,
+  "versionName": "4.1",
+  "apk": "https://manuelkiessling.de/apps/matchakte/matchakte.apk",
+  "sha256": "08552d7ea4eb9f3471209f720b67dbe0ce2581e248ccdd6d6db3a356ac7a044b",
+  "notes": [
+    "Verletzungen und Sperren werden online aktualisiert",
+    "Premier League: Verletzungsstatus live von der Liga",
+    "Wetten im Buch werden automatisch abgerechnet",
+    "Update-Hinweis direkt in der App"
+  ]
+}

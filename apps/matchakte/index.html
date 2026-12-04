@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Matchakte – App herunterladen</title>
+<link rel="icon" href="icon.png">
+<style>
+  body { margin:0; font-family:system-ui,-apple-system,Roboto,sans-serif; background:#0F1512; color:#E9EEE8; }
+  main { max-width:520px; margin:0 auto; padding:36px 22px 50px; }
+  .head { text-align:center; } .head img { width:110px; height:110px; border-radius:26px; }
+  h1 { font-size:28px; margin:14px 0 4px; letter-spacing:.02em; } .ver { color:#97A39B; font-size:14px; }
+  .dl { display:block; text-align:center; margin:26px 0 8px; padding:18px; border-radius:16px; background:#F0A548; color:#16201B; font-weight:800; font-size:19px; text-decoration:none; }
+  .card { background:#18201C; border:1px solid #2A352F; border-radius:16px; padding:16px 18px; margin-top:16px; }
+  h2 { font-size:17px; margin:0 0 8px; } ol, ul { margin:0; padding-left:20px; color:#B9C4BC; line-height:1.6; font-size:15px; }
+  small { color:#6F7B73; display:block; text-align:center; margin-top:24px; line-height:1.5; }
+</style>
+</head>
+<body><main>
+  <div class="head"><img src="icon.png" alt=""><h1>Matchakte</h1><div class="ver" id="ver">Fußball-Datenpool für Android</div></div>
+  <a class="dl" href="matchakte.apk" download>⬇ App herunterladen</a>
+  <div class="ver" style="text-align:center">Nur Android · ab Android 7</div>
+  <div class="card"><h2>Neu in dieser Version</h2><ul id="notes"><li>Wird geladen …</li></ul></div>
+  <div class="card"><h2>So installierst du ein Update</h2>
+    <ol>
+      <li>Oben auf „App herunterladen“ tippen.</li>
+      <li>Die heruntergeladene Datei öffnen und „Installieren“ wählen.</li>
+      <li>Falls Android fragt: Installation aus dieser Quelle erlauben.</li>
+      <li>Die neue Version wird über die alte installiert. Dein Wett-Tagebuch bleibt erhalten.</li>
+    </ol>
+  </div>
+  <small>Die App aktualisiert Tabellen, Ergebnisse, Spielpläne und Ausfälle selbst und meldet sich, wenn es eine neue Version gibt.<br>Hilfe bei Glücksspielproblemen: check-dein-spiel.de · 0800 1 37 27 00 (kostenlos, anonym)</small>
+</main>
+<script>
+fetch("version.json?t="+Date.now()).then(r=>r.json()).then(v=>{
+  document.getElementById("ver").textContent="Version "+v.versionName+" · Fußball-Datenpool für Android";
+  const ul=document.getElementById("notes");ul.innerHTML="";
+  (v.notes||[]).forEach(n=>{const li=document.createElement("li");li.textContent=n;ul.appendChild(li);});
+}).catch(()=>{document.getElementById("notes").innerHTML="<li>Versionshinweise gerade nicht abrufbar.</li>";});
+</script>
+</body>
+</html>
