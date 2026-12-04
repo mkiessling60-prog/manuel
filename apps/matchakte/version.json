@@ -1,12 +1,12 @@
 {
-  "versionCode": 6,
-  "versionName": "4.1",
+  "versionCode": 7,
+  "versionName": "4.2",
   "apk": "https://manuelkiessling.de/apps/matchakte/matchakte.apk",
-  "sha256": "08552d7ea4eb9f3471209f720b67dbe0ce2581e248ccdd6d6db3a356ac7a044b",
+  "sha256": "3a1e7f1e6c9b0053d5859a01f2ca7ce37bb1fff07918478f20afdecd53b779d4",
   "notes": [
-    "Verletzungen und Sperren werden online aktualisiert",
-    "Premier League: Verletzungsstatus live von der Liga",
-    "Wetten im Buch werden automatisch abgerechnet",
-    "Update-Hinweis direkt in der App"
+    "Neuer Reiter Tipps: Die App tippt 1., 2. und 3. Liga sowie die Topspiele in England und Spanien",
+    "Mehrere Mitspieler tippen dagegen, Rangliste mit 4/3/2 Punkten",
+    "Automatische Auswertung nach dem Spiel",
+    "Statistik, wie oft die App bei grüner, gelber und roter Ampel richtig liegt"
   ]
 }
