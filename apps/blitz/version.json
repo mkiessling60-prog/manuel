@@ -1,0 +1,12 @@
+{
+  "versionCode": 8,
+  "versionName": "2.4",
+  "apk": "https://manuelkiessling.de/apps/blitz/kiessling-blitz.apk",
+  "sha256": "56788761dd4a86e565cf42f34123a1eeaf4c697d33be0d334d2b67d1a94f863c",
+  "notes": [
+    "Neu: App aktualisiert sich ab jetzt selbst",
+    "Einrichtungs-Assistent und Hilfe-Bereich",
+    "Autostart im Auto per Bluetooth",
+    "Warnungen auch beim Telefonieren hörbar"
+  ]
+}

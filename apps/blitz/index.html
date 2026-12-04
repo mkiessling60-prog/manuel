@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kießling Blitz – App herunterladen</title>
+<link rel="icon" href="icon.png">
+<style>
+  body { margin:0; font-family:system-ui,-apple-system,Roboto,sans-serif; background:#0E1116; color:#E8ECF1; }
+  main { max-width:520px; margin:0 auto; padding:36px 22px 50px; }
+  .head { text-align:center; } .head img { width:110px; height:110px; border-radius:26px; }
+  h1 { font-size:28px; margin:14px 0 4px; } .ver { color:#8A94A3; font-size:14px; }
+  .dl { display:block; text-align:center; margin:26px 0 8px; padding:18px; border-radius:16px; background:#3B9CFF; color:#fff; font-weight:800; font-size:19px; text-decoration:none; }
+  .card { background:#171B22; border:1px solid #262C36; border-radius:16px; padding:16px 18px; margin-top:16px; }
+  h2 { font-size:17px; margin:0 0 8px; } ol, ul { margin:0; padding-left:20px; color:#B8C0CC; line-height:1.6; font-size:15px; }
+  .warn { color:#ff9c9c; font-size:14px; line-height:1.5; } small { color:#667; display:block; text-align:center; margin-top:24px; }
+</style>
+</head>
+<body><main>
+  <div class="head"><img src="icon.png" alt=""><h1>Kießling Blitz</h1><div class="ver" id="ver">Blitzer-App für Android</div></div>
+  <a class="dl" href="kiessling-blitz.apk" download>⬇ App herunterladen</a>
+  <div class="ver" style="text-align:center">Nur Android · keine Werbung · kein Tracking</div>
+  <div class="card"><h2>So installierst du sie</h2><ol>
+    <li>Oben auf <b>„App herunterladen“</b> tippen.</li>
+    <li>Die Datei öffnen. Android fragt, ob der Browser <b>Apps installieren</b> darf → erlauben.</li>
+    <li><b>„Installieren“</b> tippen, App öffnen – der Assistent erklärt den Rest.</li>
+    <li>Updates kommen ab jetzt <b>automatisch</b> in der App.</li></ol></div>
+  <div class="card"><h2>Was sie kann</h2><ul>
+    <li>Feste Blitzer, Streckenradar, Rotlicht – ganz Deutschland, auch offline</li>
+    <li>Vorwarnung mit Ton, Sprache und Vibration – auch im Hintergrund und beim Telefonieren</li>
+    <li>Streckenradar mit Live-Durchschnitt</li>
+    <li>Mobile Blitzer melden, Strecke prüfen, Sprachsteuerung, Satellitenbild</li>
+    <li>Startet von selbst, wenn das Handy mit dem Auto verbindet</li></ul></div>
+  <div class="card warn">Hinweis: In Deutschland ist die Blitzerwarnung während der Fahrt verboten (§ 23 Abs. 1c StVO, 75 € + 1 Punkt) – auch über das Handy des Beifahrers.</div>
+  <small>Private App von Manuel Kießling · Daten © OpenStreetMap-Mitwirkende</small>
+</main>
+<script>
+fetch('version.json?t=' + Date.now()).then(r => r.json()).then(j => { document.getElementById('ver').textContent = 'Version ' + j.versionName + ' · Blitzer-App für Android'; }).catch(() => {});
+</script>
+</body></html>
