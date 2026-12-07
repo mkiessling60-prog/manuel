@@ -1,11 +1,11 @@
 {
-  "versionCode": 9,
-  "versionName": "2.5",
+  "versionCode": 10,
+  "versionName": "2.6",
   "apk": "https://manuelkiessling.de/apps/blitz/kiessling-blitz.apk",
-  "sha256": "97c02980c3434d47ab7d77259357a37dfa3471c75b4211f421e04aff85e4cd14",
+  "sha256": "60766ec2e8c555cdf1fd505a4348716e6c36e199ced2d6db6e2ee5d45d73276e",
   "notes": [
-    "Alle Blitzerarten: Abstandsmessung, Lärmblitzer, Bahnübergang, LKW-Gewicht/Höhe, Durchfahrts- und Überholverbot",
-    "Mobil melden mit Auswahl: Blitzer, Blitzeranhänger (bleibt 1 Woche) oder Abstand",
-    "Sprachbefehle: „Abstandsmessung melden“, „Blitzeranhänger melden“"
+    "Sprachbefehle jetzt auch im Hintergrund: Bildschirm aus, Maps offen oder beim Telefonieren",
+    "Dafür in den Einstellungen „Freihändig“ anschalten",
+    "In der Benachrichtigung siehst du „🎤 hört zu“"
   ]
 }
