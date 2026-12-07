@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuel Kießling – Dachdecker auf dem Weg zum KI-Manager</title>
-<meta name="description" content="Manuel Kießling (Kiessling) – 26 Jahre Dachdecker und Vorarbeiter, jetzt auf dem Weg zum KI-Manager. 36 KI-Kurse abgeschlossen. Vom Dach in die Daten.">
+<meta name="description" content="Manuel Kießling (Kiessling) – 26 Jahre Dachdecker und Vorarbeiter, jetzt auf dem Weg zum KI-Manager. 38 KI-Kurse abgeschlossen, 17 eigene Apps mit KI gebaut. Vom Dach in die Daten.">
 <meta name="author" content="Manuel Kießling">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://manuelkiessling.de/">
@@ -287,13 +287,50 @@ footer{padding:40px 0 60px;text-align:center;font-size:14px;color:var(--muted)}
 .legal-body h3{margin:6px 0 10px;font-size:20px}.legal-body h4{margin:16px 0 4px;font-size:15px}
 .legal-body p{margin:6px 0}.legal-body a{color:var(--accent)}
 </style>
+<style>
+/* ---------- Apps ---------- */
+.app-flow{display:flex;align-items:stretch;gap:10px;margin:-8px 0 26px;flex-wrap:wrap}
+.app-flow div{flex:1;min-width:150px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.app-flow b{display:block;font-family:var(--mono);font-size:13.5px;color:var(--accent)}
+.app-flow span{font-size:13.5px;color:var(--muted)}
+.app-flow i{align-self:center;color:var(--muted);font-style:normal}
+@media(max-width:760px){.app-flow i{display:none}.app-flow div{min-width:calc(50% - 5px)}}
+.app-filters{margin-bottom:20px}
+.app-filters small{opacity:.65;margin-left:4px;font-family:var(--mono)}
+.apps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:980px){.apps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.apps{grid-template-columns:minmax(0,1fr)}}
+.app{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,border-color .2s,box-shadow .2s}
+.app:hover{transform:translateY(-3px);border-color:var(--a);box-shadow:0 0 0 1px var(--a),0 18px 40px -20px var(--a)}
+.app.hide{display:none}
+.app-vid{position:relative;aspect-ratio:1;background:#f6efe2;border-bottom:1px solid var(--line)}
+.app-vid video{display:block;width:100%;height:100%;object-fit:cover;cursor:pointer}
+.app-play{position:absolute;right:14px;bottom:14px;width:56px;height:56px;border-radius:50%;border:3px solid #1d1a17;background:#f5b400;box-shadow:4px 4px 0 #1d1a17;cursor:pointer;display:grid;place-items:center;transition:transform .15s,opacity .2s}
+.app-play span{width:0;height:0;border-left:17px solid #1d1a17;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
+.app-play:hover{transform:scale(1.07)}
+.app.playing .app-play{opacity:0;pointer-events:none}
+.app-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.app-meta{display:flex;justify-content:space-between;align-items:center}
+.app-cat{font:700 11px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:#04121a;background:var(--a);padding:3px 9px;border-radius:999px;filter:saturate(1.1) brightness(1.25)}
+.app-n{font:700 12px var(--mono);color:var(--muted)}
+.app h3{margin:2px 0 0;font-family:var(--slab);font-weight:700;font-size:25px;letter-spacing:-.01em;color:#fff}
+.app-tag{margin:0;color:var(--a);filter:brightness(1.55) saturate(.9);font-weight:600;font-size:15px}
+.app-idea{margin:4px 0 0;font-size:14.5px;color:var(--muted);line-height:1.55}
+.app-idea b{color:var(--text)}
+.app-feats{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column;gap:5px}
+.app-feats li{font-size:14px;padding-left:20px;position:relative}
+.app-feats li:before{content:"";position:absolute;left:2px;top:.55em;width:8px;height:8px;border-radius:2px;background:var(--a);transform:rotate(45deg);filter:brightness(1.3)}
+.app-note{margin:6px 0 0;font-size:12.5px;line-height:1.45;color:#fbbf24;border-left:3px solid #fbbf24;padding-left:10px}
+.app-foot{font-size:12.5px;color:var(--muted);margin-top:22px}
+@media (prefers-reduced-motion: reduce){.app,.app-play{transition:none}}
+</style>
 </head>
 <body>
 <nav>
   <div class="wrap">
     <a class="logo" href="#top"><i>MK</i>Manuel Kießling</a>
     <div class="navlinks">
-      <a href="#welten">Zwei Welten</a><a href="#weg">Werdegang</a><a href="#uebersetzer">Übersetzer</a><a href="#brücke">Brücke</a><a href="#werkzeug">Werkzeug</a><a href="#kurse">Kurse</a><a href="#spiel">Spiel</a>
+      <a href="#welten">Zwei Welten</a><a href="#weg">Werdegang</a><a href="#uebersetzer">Übersetzer</a><a href="#brücke">Brücke</a><a href="#werkzeug">Werkzeug</a><a href="#kurse">Kurse</a><a href="#apps">Apps</a><a href="#spiel">Spiel</a>
     </div>
     <div class="morphbar" title="Wie weit die Umschulung beim Scrollen schon ist"><span>🔨</span><div class="track"><div class="fill" id="mfill"></div></div><span>💻</span><span class="pct" id="mpct">Handwerk</span></div>
   </div>
@@ -423,9 +460,197 @@ footer{padding:40px 0 60px;text-align:center;font-size:14px;color:var(--muted)}
   </div>
 </section>
 
-<section id="spiel" class="digital" style="background:var(--d-bg2)">
+<section id="apps" class="digital" style="background:var(--d-bg2)">
   <div class="wrap">
-    <div class="sec-head reveal"><div class="num">08 / Halbzeitpause</div><h2>Elfmeterschießen gegen die Löwen 🦁</h2><p class="lead">Fünf Schüsse, fünf Paraden. Du gegen den TSV 1860 München. Viel Glück, du wirst es brauchen.</p></div>
+    <div class="sec-head reveal"><div class="num">08 / Apps</div><h2>17 Apps, gebaut mit KI</h2><p class="lead">Ich habe eine Idee, beschreibe sie der KI (Claude), teste die App auf dem Handy und verbessere sie so lange, bis sie passt. So sind in wenigen Monaten 17 Android-Apps entstanden. Jede erklärt sich hier in einem kurzen Cartoon.</p></div>
+    <div class="app-flow reveal" aria-label="So entsteht eine App">
+      <div><b>1 · Idee</b><span>Was nervt mich, was fehlt mir?</span></div><i aria-hidden="true">→</i>
+      <div><b>2 · Beschreiben</b><span>Klar sagen, was die App können soll</span></div><i aria-hidden="true">→</i>
+      <div><b>3 · Testen</b><span>Auf dem Handy ausprobieren</span></div><i aria-hidden="true">→</i>
+      <div><b>4 · Verbessern</b><span>Nachschärfen, bis es sitzt</span></div>
+    </div>
+    <div class="filters app-filters reveal" role="group" aria-label="Apps filtern">
+      <button class="chip on" data-f="alle" aria-pressed="true">Alle <small>17</small></button><button class="chip" data-f="Alltag" aria-pressed="false">Alltag <small>6</small></button><button class="chip" data-f="Lernen" aria-pressed="false">Lernen <small>4</small></button><button class="chip" data-f="Spiel" aria-pressed="false">Spiele <small>7</small></button>
+    </div>
+    <div class="apps" id="appGrid">
+      <article class="app reveal" data-cat="Lernen" style="--a:#7c5cdb">
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/johanna-klang.jpg" aria-label="Cartoon-Video: So funktioniert Johanna Klang"><source src="medien/apps/johanna-klang.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Johanna Klang abspielen"><span></span></button></div>
+        <div class="app-body">
+          <div class="app-meta"><span class="app-cat">Lernen</span><span class="app-n">01</span></div>
+          <h3>Johanna Klang</h3>
+          <p class="app-tag">Die Klavierschule für die Hosentasche.</p>
+          <p class="app-idea"><b>Meine Idee:</b> Eine Klavierschule zum Mitnehmen: Schritt für Schritt mit Erklärvideo und Tastenvorgabe, vom ersten Ton bis zum Niveau einer richtigen Klavierschule. Läuft auf dem Handy und im Browser am Laptop.</p>
+          <ul class="app-feats"><li>Erklärvideo zu jeder Lektion</li><li>Leuchtende Tasten zeigen den Weg</li><li>Vom ersten Ton bis Fortgeschritten</li></ul>
+        </div>
+      </article>
+      <article class="app reveal" data-cat="Alltag" style="--a:#2563eb">
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/unterhaltslotse.jpg" aria-label="Cartoon-Video: So funktioniert Unterhaltslotse"><source src="medien/apps/unterhaltslotse.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Unterhaltslotse abspielen"><span></span></button></div>
+        <div class="app-body">
+          <div class="app-meta"><span class="app-cat">Alltag</span><span class="app-n">02</span></div>
+          <h3>Unterhaltslotse</h3>
+          <p class="app-tag">Der Lotse durch Ämter, Tabellen und Paragraphen.</p>
+          <p class="app-idea"><b>Meine Idee:</b> Beim Thema Unterhalt verliert man schnell den Überblick: Welches Amt, welcher Paragraph, welche Tabelle? Der Unterhaltslotse bündelt alles und rechnet mit Postleitzahl und Kinderdaten direkt los.</p>
+          <ul class="app-feats"><li>PLZ und Kinder eingeben, Ergebnis sofort</li><li>Düsseldorfer Tabelle &amp; Paragraphen erklärt</li><li>Ämter, Telefonnummern &amp; Musterschreiben</li></ul>
+        </div>
+      </article>
+      <article class="app reveal" data-cat="Alltag" style="--a:#5b7fd6">
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/ruhepol.jpg" aria-label="Cartoon-Video: So funktioniert Ruhepol"><source src="medien/apps/ruhepol.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Ruhepol abspielen"><span></span></button></div>
+        <div class="app-body">
+          <div class="app-meta"><span class="app-cat">Alltag</span><span class="app-n">03</span></div>
+          <h3>Ruhepol</h3>
+          <p class="app-tag">Ein ruhiger Ort für unruhige Tage.</p>
+          <p class="app-idea"><b>Meine Idee:</b> Eine App für Menschen mit ADHS oder Migräne: ruhiges Bild, Musik, Erinnerung an Medikamente, Hausmittel-Tipps und ein Notruf-Knopf, alles an einem Ort.</p>
+          <ul class="app-feats"><li>Ruhige Musik &amp; Atemübung</li><li>Erinnert an Medikamente</li><li>Hausmittel-Tipps &amp; Notruf-Knopf</li></ul>
+        </div>
+      </article>
+      <article class="app reveal" data-cat="Spiel" style="--a:#c4561b">
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/kiessling-muehle.jpg" aria-label="Cartoon-Video: So funktioniert Kießling Mühle"><source src="medien/apps/kiessling-muehle.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Kießling Mühle abspielen"><span></span></button></div>
+        <div class="app-body">
+          <div class="app-meta"><span class="app-cat">Spiel</span><span class="app-n">04</span></div>
+          <h3>Kießling Mühle</h3>
+          <p class="app-tag">Mühle gegen eine KI, die dich wirklich fordert.</p>
+          <p class="app-idea"><b>Meine Idee:</b> Wenn mir langweilig ist, spiele ich gern Mühle. Die Mühle-Spiele im Netz waren mir aber viel zu leicht. Also wollte ich eine KI, die richtig dagegenhält.</p>
+          <ul class="app-feats"><li>4 Stufen bis zum Kießling-Modus</li><li>Starke KI, die echt mitdenkt</li><li>Eigene Musik &amp; eigenes Logo</li></ul>
+        </div>
+      </article>
+      <article class="app reveal" data-cat="Alltag" style="--a:#059669">
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/matchakte.jpg" aria-label="Cartoon-Video: So funktioniert Matchakte"><source src="medien/apps/matchakte.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Matchakte abspielen"><span></span></button></div>
+        <div class="app-body">
+          <div class="app-meta"><span class="app-cat">Alltag</span><span class="app-n">05</span></div>
+          <h3>Matchakte</h3>
+          <p class="app-tag">Erst die Akte lesen, dann tippen.</p>
+          <p class="app-idea"><b>Meine Idee:</b> Für meine Fußball-Tipps wollte ich nicht jedes Spiel einzeln recherchieren. Die Matchakte zeigt Form, Ausfälle und die wichtigsten Fakten. Mit Freunden gibt es eine Tipprunde gegen die App.</p>
+          <ul class="app-feats"><li>Form, Ausfälle &amp; Fakten zu jedem Spiel</li><li>1. bis 3. Liga plus Europas Top-Ligen</li><li>Tipprunde: wir gegen die App</li></ul><p class="app-note">Glücksspiel ist erst ab 18 erlaubt und kann süchtig machen.</p>
+        </div>
+      </article>
+      <article class="app reveal" data-cat="Lernen" style="--a:#15803d">
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/spielvogel-heinz.jpg" aria-label="Cartoon-Video: So funktioniert Spielvogel Heinz"><source src="medien/apps/spielvogel-heinz.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Spielvogel Heinz abspielen"><span></span></button></div>
+        <div class="app-body">
+          <div class="app-meta"><span class="app-cat">Lernen</span><span class="app-n">06</span></div>
+          <h3>Spielvogel Heinz</h3>
+          <p class="app-tag">Die Torwartschule für Kinder und ihre Trainer.</p>
+          <p class="app-idea"><b>Meine Idee:</b> Torwarttraining mit Kindern braucht gute Übungen für jedes Alter. Spielvogel Heinz sammelt sie von der U7 bis zur A-Jugend, mit dem Anspruch, so gut wie der DFB-Standard zu sein.</p>
+          <ul class="app-feats"><li>Für jede Altersklasse von U7 bis A-Jugend</li><li>Übungen Schritt für Schritt erklärt</li><li>Qualität nach DFB-Vorbild</li></ul>
+        </div>
+      </article>
+      <article class="app reveal" data-cat="Lernen" style="--a:#db2777">
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/sprechklang.jpg" aria-label="Cartoon-Video: So funktioniert Sprechklang"><source src="medien/apps/sprechklang.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Sprechklang abspielen"><span></span></button></div>
+        <div class="app-body">
+          <div class="app-meta"><span class="app-cat">Lernen</span><span class="app-n">07</span></div>
+          <h3>Sprechklang</h3>
+          <p class="app-tag">Sprechen üben, als wär’s ein Song.</p>
+          <p class="app-idea"><b>Meine Idee:</b> Sprechen üben macht mit Musik mehr Spaß: rhythmische Übungen zum Beat, Mitsingen im Karaoke-Modus, Entspannungsklänge und Merklieder für Sätze aus dem Alltag.</p>
+          <ul class="app-feats"><li>Sprechübungen im Takt zum Beat</li><li>Karaoke-Modus zum Mitsingen</li><li>Merklieder &amp; Klangräume</li></ul>
+        </div>
+      </article>
+      <article class="app reveal" data-cat="Alltag" style="--a:#0e9f8e">
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/ausflugsschatz.jpg" aria-label="Cartoon-Video: So funktioniert Ausflugsschatz"><source src="medien/apps/ausflugsschatz.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Ausflugsschatz abspielen"><span></span></button></div>
+        <div class="app-body">
+          <div class="app-meta"><span class="app-cat">Alltag</span><span class="app-n">08</span></div>
+          <h3>Ausflugsschatz</h3>
+          <p class="app-tag">Kleine Abenteuer für zwei – unter 100 €.</p>
+          <p class="app-idea"><b>Meine Idee:</b> Besondere Ausflüge müssen nicht teuer sein. Die App sammelt Ideen unter 100 € für zwei Personen, passend zur Jahreszeit, und hat ein eigenes Spontan-Feld fürs Ries rund um Nördlingen.</p>
+          <ul class="app-feats"><li>Preise immer für zwei Personen</li><li>Passend zur Jahreszeit: Wellness, Essen, Natur</li><li>Spontan ab Nördlingen: Umkreis wählen</li></ul>
+        </div>
+      </article>
+      <article class="app reveal" data-cat="Lernen" style="--a:#0284c7">
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/kiessling-iq.jpg" aria-label="Cartoon-Video: So funktioniert Kießling IQ"><source src="medien/apps/kiessling-iq.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Kießling IQ abspielen"><span></span></button></div>
+        <div class="app-body">
+          <div class="app-meta"><span class="app-cat">Lernen</span><span class="app-n">09</span></div>
+          <h3>Kießling IQ</h3>
+          <p class="app-tag">Ehrlich testen statt Schmeichel-Ergebnis.</p>
+          <p class="app-idea"><b>Meine Idee:</b> Viele IQ-Tests im Netz loben jeden in den Himmel. Ich wollte einen ehrlichen Test mit echten Aufgaben und einem realistischen Niveau.</p>
+          <ul class="app-feats"><li>Echte Matrizen- und Logik-Aufgaben</li><li>Realistisches Niveau mit Zeitlimit</li><li>Ehrliches Ergebnis mit Erklärung</li></ul>
+        </div>
+      </article>
+      <article class="app reveal" data-cat="Spiel" style="--a:#b3261e">
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/kiessling-dame.jpg" aria-label="Cartoon-Video: So funktioniert Kießling Dame"><source src="medien/apps/kiessling-dame.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Kießling Dame abspielen"><span></span></button></div>
+        <div class="app-body">
+          <div class="app-meta"><span class="app-cat">Spiel</span><span class="app-n">10</span></div>
+          <h3>Kießling Dame</h3>
+          <p class="app-tag">Dame nach bayerischen Regeln – mit Biss.</p>
+          <p class="app-idea"><b>Meine Idee:</b> Nach der Mühle kam die Dame, und zwar nach den Regeln, wie wir sie in Bayern spielen: Steine ziehen und schlagen nur nach vorn. Mein Vater spielt auch mit, deshalb gibt es rockige Musik dazu.</p>
+          <ul class="app-feats"><li>Bayerische Regeln: Steine nur vorwärts</li><li>Gleiche 4 Stufen wie bei der Mühle</li><li>Rockige Musik zu jeder Stufe</li></ul>
+        </div>
+      </article>
+      <article class="app reveal" data-cat="Spiel" style="--a:#0ea5e9">
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/wolkenhuepfer.jpg" aria-label="Cartoon-Video: So funktioniert Wolkenhüpfer"><source src="medien/apps/wolkenhuepfer.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Wolkenhüpfer abspielen"><span></span></button></div>
+        <div class="app-body">
+          <div class="app-meta"><span class="app-cat">Spiel</span><span class="app-n">11</span></div>
+          <h3>Wolkenhüpfer</h3>
+          <p class="app-tag">Hüpfen, sammeln, entdecken – bis ins Weltall.</p>
+          <p class="app-idea"><b>Meine Idee:</b> Ein Jump-’n’-Run wie die Klassiker von früher: lustige Gegner, eigener Avatar, Power-ups und versteckte Geheimnisse, mit Wasserwelt und einer Welt im Weltall.</p>
+          <ul class="app-feats"><li>Viele Welten – vom Wasser bis ins Weltall</li><li>Eigenen Avatar erstellen</li><li>Power-ups &amp; versteckte Geheimnisse</li></ul>
+        </div>
+      </article>
+      <article class="app reveal" data-cat="Spiel" style="--a:#d97706">
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/wuerfelknacker.jpg" aria-label="Cartoon-Video: So funktioniert Würfelknacker"><source src="medien/apps/wuerfelknacker.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Würfelknacker abspielen"><span></span></button></div>
+        <div class="app-body">
+          <div class="app-meta"><span class="app-cat">Spiel</span><span class="app-n">12</span></div>
+          <h3>Würfelknacker</h3>
+          <p class="app-tag">Erst denken, dann tippen.</p>
+          <p class="app-idea"><b>Meine Idee:</b> Inspiriert von einem Pfeil-Würfel-Puzzle, nur anspruchsvoller: Jeder Block fliegt in seine Pfeilrichtung, aber nur, wenn der Weg frei ist.</p>
+          <ul class="app-feats"><li>Würfel aus Pfeil-Blöcken zerlegen</li><li>Jeder Block fliegt in Pfeilrichtung</li><li>Kniffliger von Level zu Level</li></ul>
+        </div>
+      </article>
+      <article class="app reveal" data-cat="Spiel" style="--a:#e11d48">
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/pfeilklang.jpg" aria-label="Cartoon-Video: So funktioniert Pfeilklang"><source src="medien/apps/pfeilklang.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Pfeilklang abspielen"><span></span></button></div>
+        <div class="app-body">
+          <div class="app-meta"><span class="app-cat">Spiel</span><span class="app-n">13</span></div>
+          <h3>Pfeilklang</h3>
+          <p class="app-tag">Rollen, verbinden, knobeln – jeden Tag neu.</p>
+          <p class="app-idea"><b>Meine Idee:</b> Eine Mischung aus zwei Handy-Knobelspielen, die ich mag, nur besser: mit Musik, vielen Leveln, Tipps, Rückgängig-Knopf und täglicher Challenge.</p>
+          <ul class="app-feats"><li>Kugel rollt und färbt den Weg</li><li>Punkte clever verbinden</li><li>Tägliche Challenge, Tipps &amp; Rückgängig</li></ul>
+        </div>
+      </article>
+      <article class="app reveal" data-cat="Spiel" style="--a:#1f7a4c">
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/kiessling-spider.jpg" aria-label="Cartoon-Video: So funktioniert Kießling Spider"><source src="medien/apps/kiessling-spider.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Kießling Spider abspielen"><span></span></button></div>
+        <div class="app-body">
+          <div class="app-meta"><span class="app-cat">Spiel</span><span class="app-n">14</span></div>
+          <h3>Kießling Spider</h3>
+          <p class="app-tag">Der Solitär-Klassiker als Duell.</p>
+          <p class="app-idea"><b>Meine Idee:</b> Spider-Solitär spielt man normalerweise allein. Ich wollte es zu zweit spielen können, und es sollte richtig cool aussehen.</p>
+          <ul class="app-feats"><li>Zu zweit spielen, Zug um Zug</li><li>Punkte-Duell mit Live-Stand</li><li>Jede fertige Reihe wird gefeiert</li></ul>
+        </div>
+      </article>
+      <article class="app reveal" data-cat="Alltag" style="--a:#4f46e5">
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/feedfrei.jpg" aria-label="Cartoon-Video: So funktioniert Feedfrei"><source src="medien/apps/feedfrei.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Feedfrei abspielen"><span></span></button></div>
+        <div class="app-body">
+          <div class="app-meta"><span class="app-cat">Alltag</span><span class="app-n">15</span></div>
+          <h3>Feedfrei</h3>
+          <p class="app-tag">Drei Feeds. Eine App. Null Werbung.</p>
+          <p class="app-idea"><b>Meine Idee:</b> TikTok, Facebook und Telegram in einer einzigen App, ohne ständig Werbung schauen zu müssen.</p>
+          <ul class="app-feats"><li>Drei Apps in einer</li><li>Werbung wird ausgeblendet</li><li>Mit einem Tipp hin- und herwechseln</li></ul>
+        </div>
+      </article>
+      <article class="app reveal" data-cat="Alltag" style="--a:#eab308">
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/kiessling-blitz.jpg" aria-label="Cartoon-Video: So funktioniert Kießling Blitz"><source src="medien/apps/kiessling-blitz.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Kießling Blitz abspielen"><span></span></button></div>
+        <div class="app-body">
+          <div class="app-meta"><span class="app-cat">Alltag</span><span class="app-n">16</span></div>
+          <h3>Kießling Blitz</h3>
+          <p class="app-tag">Rechtzeitig wissen, was kommt.</p>
+          <p class="app-idea"><b>Meine Idee:</b> Eine Blitzer-App mit festen und mobilen Blitzern, frühen Warnungen, Sprachansage und Satellitenbild, die auch beim Telefonieren im Hintergrund weiterläuft. Ein paar Bekannte nutzen sie und bekommen Updates automatisch.</p>
+          <ul class="app-feats"><li>Feste &amp; mobile Blitzer auf der Karte</li><li>Warnt früh – per Sprachansage</li><li>Läuft im Hintergrund, auch beim Telefonieren</li></ul><p class="app-note">Hinweis: Wer ein Fahrzeug führt, darf in Deutschland während der Fahrt keine Blitzer-Warner nutzen (§ 23 Abs. 1c StVO).</p>
+        </div>
+      </article>
+      <article class="app reveal" data-cat="Spiel" style="--a:#ea580c">
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/statik-knacker.jpg" aria-label="Cartoon-Video: So funktioniert Statik-Knacker"><source src="medien/apps/statik-knacker.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Statik-Knacker abspielen"><span></span></button></div>
+        <div class="app-body">
+          <div class="app-meta"><span class="app-cat">Spiel</span><span class="app-n">17</span></div>
+          <h3>Statik-Knacker</h3>
+          <p class="app-tag">Ein Dachdecker weiß, wo die Statik nachgibt.</p>
+          <p class="app-idea"><b>Meine Idee:</b> Ein 2D-Comic-Spiel im Stil von Worms: viele Waffen, Gebäude von der Holzhütte bis zur Burg und echte Zerstörungsphysik. Das Konzept habe ich vorher mit einer KI ausgearbeitet.</p>
+          <ul class="app-feats"><li>Von der Holzhütte bis zur Burg</li><li>Physik: Alles kracht zusammen</li><li>Gegner schießen zurück</li></ul>
+        </div>
+      </article>
+    </div>
+    <p class="app-foot mono">Die Apps sind persönliche Projekte für mich, meine Familie und Freunde und nicht im Play Store. Die Cartoons zeigen die Idee und die Grundfunktion vereinfacht.</p>
+  </div>
+</section>
+
+<section id="spiel" class="digital">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="num">09 / Halbzeitpause</div><h2>Elfmeterschießen gegen die Löwen 🦁</h2><p class="lead">Fünf Schüsse, fünf Paraden. Du gegen den TSV 1860 München. Viel Glück, du wirst es brauchen.</p></div>
     <div class="game reveal">
       <div class="scoreboard">
         <div class="team"><span class="tname">Dein Team</span><span class="pens" id="pensYou"></span></div>
@@ -458,7 +683,7 @@ footer{padding:40px 0 60px;text-align:center;font-size:14px;color:var(--muted)}
 <section id="kontakt" class="digital">
   <div class="wrap">
     <div class="contact reveal"><div class="box2">
-      <div class="num" style="color:#22d3ee">09 / Kontakt</div>
+      <div class="num" style="color:#22d3ee">10 / Kontakt</div>
       <h2>Richtfest geplant. Helfer willkommen.</h2>
       <p>KI im Handwerk, KI-Management oder Tipps rund um die Umschulung: Ich freue mich über jeden Kontakt.</p>
       <a class="btn primary" href="https://www.linkedin.com/in/manuel-kie%C3%9Fling-58178b43a" target="_blank" rel="noopener">Auf LinkedIn schreiben ↗</a>
@@ -468,7 +693,7 @@ footer{padding:40px 0 60px;text-align:center;font-size:14px;color:var(--muted)}
 
 <footer class="digital">
   <div class="wrap">© <span id="yr"></span> Manuel Kießling · Handgemacht mit Code · Gehostet auf GitHub Pages
-  <div class="transparency"><b>KI-Transparenzhinweis:</b> Das Porträtfoto auf dieser Seite ist KI-generiert bzw. mit KI bearbeitet. Texte und Programmcode wurden mit Unterstützung von KI (Claude) erstellt und inhaltlich geprüft. Der „Übersetzer“ ist ein festes Wörterbuch und kein KI-Chatbot.</div></div>
+  <div class="transparency"><b>KI-Transparenzhinweis:</b> Das Porträtfoto auf dieser Seite ist KI-generiert bzw. mit KI bearbeitet. Texte, Programmcode, die vorgestellten Apps und die App-Cartoons wurden mit Unterstützung von KI (Claude) erstellt und inhaltlich geprüft. Der „Übersetzer“ ist ein festes Wörterbuch und kein KI-Chatbot.</div></div>
 <p class="legal-links"><a href="#impressum">Impressum</a> · <a href="#datenschutz">Datenschutz</a></p>
 <div class="legal">
   <details id="impressum">
@@ -798,5 +1023,29 @@ window.__start1860 = () => { document.getElementById('spiel').scrollIntoView({be
 })();
 </script>
 <script>(()=>{const o=()=>{const d=document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;setTimeout(()=>d.scrollIntoView({block:'start'}),30);}};addEventListener('hashchange',o);o();})();</script>
+<script>
+/* ---------- Apps: Videos spielen, sobald sie sichtbar sind ---------- */
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const cards = [...document.querySelectorAll('#appGrid .app')];
+  const play = (card, user) => { const v = card.querySelector('video'); if (user) card.dataset.user = 'play';
+    const p = v.play(); if (p && p.catch) p.catch(() => {}); };
+  const pause = (card, user) => { card.querySelector('video').pause(); if (user) card.dataset.user = 'pause'; };
+  cards.forEach(card => { const v = card.querySelector('video');
+    v.addEventListener('play', () => card.classList.add('playing'));
+    v.addEventListener('pause', () => card.classList.remove('playing'));
+    card.querySelector('.app-play').addEventListener('click', () => play(card, true));
+    v.addEventListener('click', () => v.paused ? play(card, true) : pause(card, true)); });
+  if (!reduce && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { const card = e.target.closest('.app');
+      if (e.isIntersecting && e.intersectionRatio >= .6) { if (card.dataset.user !== 'pause') play(card); } else pause(card); }), { threshold: [0, .6] });
+    cards.forEach(c => io.observe(c.querySelector('.app-vid')));
+  }
+  document.querySelectorAll('.app-filters .chip').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('.app-filters .chip').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); });
+    const f = b.dataset.f; cards.forEach(c => { const hide = f !== 'alle' && c.dataset.cat !== f; c.classList.toggle('hide', hide); if (hide) pause(c); });
+  }));
+})();
+</script>
 </body>
 </html>
