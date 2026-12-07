@@ -288,6 +288,11 @@ footer{padding:40px 0 60px;text-align:center;font-size:14px;color:var(--muted)}
 .legal-body p{margin:6px 0}.legal-body a{color:var(--accent)}
 </style>
 <style>
+.app-sound{position:absolute;right:12px;top:12px;width:42px;height:42px;border-radius:50%;border:2px solid #1d1a17;background:#fff;color:#1d1a17;display:grid;place-items:center;cursor:pointer;box-shadow:3px 3px 0 #1d1a17;opacity:0;transition:opacity .2s,transform .15s}
+.app-sound svg{width:22px;height:22px}.app-sound .on{display:none}.app-sound[aria-pressed="true"] .on{display:inline}.app-sound[aria-pressed="true"] .off{display:none}
+.app-sound[aria-pressed="true"]{background:#f5b400}
+.app.playing .app-sound,.app-sound:focus-visible,.app-sound[aria-pressed="true"]{opacity:1}.app-sound:hover{transform:scale(1.07)}
+@media (hover:none){.app-sound{opacity:1}}
 /* ---------- Apps ---------- */
 .app-flow{display:flex;align-items:stretch;gap:10px;margin:-8px 0 26px;flex-wrap:wrap}
 .app-flow div{flex:1;min-width:150px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
@@ -462,7 +467,7 @@ footer{padding:40px 0 60px;text-align:center;font-size:14px;color:var(--muted)}
 
 <section id="apps" class="digital" style="background:var(--d-bg2)">
   <div class="wrap">
-    <div class="sec-head reveal"><div class="num">08 / Apps</div><h2>17 Apps, gebaut mit KI</h2><p class="lead">Ich habe eine Idee, beschreibe sie der KI (Claude), teste die App auf dem Handy und verbessere sie so lange, bis sie passt. So sind in wenigen Monaten 17 Android-Apps entstanden. Jede erklärt sich hier in einem kurzen Cartoon.</p></div>
+    <div class="sec-head reveal"><div class="num">08 / Apps</div><h2>17 Apps, gebaut mit KI</h2><p class="lead">Ich habe eine Idee, beschreibe sie der KI (Claude), teste die App auf dem Handy und verbessere sie so lange, bis sie passt. So sind in wenigen Monaten 17 Android-Apps entstanden. Jede erklärt sich hier in einem kurzen Cartoon, mit dem Lautsprecher-Knopf auch mit Musik.</p></div>
     <div class="app-flow reveal" aria-label="So entsteht eine App">
       <div><b>1 · Idee</b><span>Was nervt mich, was fehlt mir?</span></div><i aria-hidden="true">→</i>
       <div><b>2 · Beschreiben</b><span>Klar sagen, was die App können soll</span></div><i aria-hidden="true">→</i>
@@ -474,7 +479,7 @@ footer{padding:40px 0 60px;text-align:center;font-size:14px;color:var(--muted)}
     </div>
     <div class="apps" id="appGrid">
       <article class="app reveal" data-cat="Lernen" style="--a:#7c5cdb">
-        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/johanna-klang.jpg" aria-label="Cartoon-Video: So funktioniert Johanna Klang"><source src="medien/apps/johanna-klang.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Johanna Klang abspielen"><span></span></button></div>
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/johanna-klang.jpg" aria-label="Cartoon-Video: So funktioniert Johanna Klang"><source src="medien/apps/johanna-klang.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Johanna Klang abspielen"><span></span></button><button class="app-sound" type="button" aria-pressed="false" aria-label="Ton einschalten"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="off" d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
         <div class="app-body">
           <div class="app-meta"><span class="app-cat">Lernen</span><span class="app-n">01</span></div>
           <h3>Johanna Klang</h3>
@@ -484,7 +489,7 @@ footer{padding:40px 0 60px;text-align:center;font-size:14px;color:var(--muted)}
         </div>
       </article>
       <article class="app reveal" data-cat="Alltag" style="--a:#2563eb">
-        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/unterhaltslotse.jpg" aria-label="Cartoon-Video: So funktioniert Unterhaltslotse"><source src="medien/apps/unterhaltslotse.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Unterhaltslotse abspielen"><span></span></button></div>
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/unterhaltslotse.jpg" aria-label="Cartoon-Video: So funktioniert Unterhaltslotse"><source src="medien/apps/unterhaltslotse.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Unterhaltslotse abspielen"><span></span></button><button class="app-sound" type="button" aria-pressed="false" aria-label="Ton einschalten"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="off" d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
         <div class="app-body">
           <div class="app-meta"><span class="app-cat">Alltag</span><span class="app-n">02</span></div>
           <h3>Unterhaltslotse</h3>
@@ -494,7 +499,7 @@ footer{padding:40px 0 60px;text-align:center;font-size:14px;color:var(--muted)}
         </div>
       </article>
       <article class="app reveal" data-cat="Alltag" style="--a:#5b7fd6">
-        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/ruhepol.jpg" aria-label="Cartoon-Video: So funktioniert Ruhepol"><source src="medien/apps/ruhepol.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Ruhepol abspielen"><span></span></button></div>
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/ruhepol.jpg" aria-label="Cartoon-Video: So funktioniert Ruhepol"><source src="medien/apps/ruhepol.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Ruhepol abspielen"><span></span></button><button class="app-sound" type="button" aria-pressed="false" aria-label="Ton einschalten"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="off" d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
         <div class="app-body">
           <div class="app-meta"><span class="app-cat">Alltag</span><span class="app-n">03</span></div>
           <h3>Ruhepol</h3>
@@ -504,7 +509,7 @@ footer{padding:40px 0 60px;text-align:center;font-size:14px;color:var(--muted)}
         </div>
       </article>
       <article class="app reveal" data-cat="Spiel" style="--a:#c4561b">
-        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/kiessling-muehle.jpg" aria-label="Cartoon-Video: So funktioniert Kießling Mühle"><source src="medien/apps/kiessling-muehle.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Kießling Mühle abspielen"><span></span></button></div>
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/kiessling-muehle.jpg" aria-label="Cartoon-Video: So funktioniert Kießling Mühle"><source src="medien/apps/kiessling-muehle.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Kießling Mühle abspielen"><span></span></button><button class="app-sound" type="button" aria-pressed="false" aria-label="Ton einschalten"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="off" d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
         <div class="app-body">
           <div class="app-meta"><span class="app-cat">Spiel</span><span class="app-n">04</span></div>
           <h3>Kießling Mühle</h3>
@@ -514,7 +519,7 @@ footer{padding:40px 0 60px;text-align:center;font-size:14px;color:var(--muted)}
         </div>
       </article>
       <article class="app reveal" data-cat="Alltag" style="--a:#059669">
-        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/matchakte.jpg" aria-label="Cartoon-Video: So funktioniert Matchakte"><source src="medien/apps/matchakte.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Matchakte abspielen"><span></span></button></div>
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/matchakte.jpg" aria-label="Cartoon-Video: So funktioniert Matchakte"><source src="medien/apps/matchakte.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Matchakte abspielen"><span></span></button><button class="app-sound" type="button" aria-pressed="false" aria-label="Ton einschalten"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="off" d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
         <div class="app-body">
           <div class="app-meta"><span class="app-cat">Alltag</span><span class="app-n">05</span></div>
           <h3>Matchakte</h3>
@@ -524,7 +529,7 @@ footer{padding:40px 0 60px;text-align:center;font-size:14px;color:var(--muted)}
         </div>
       </article>
       <article class="app reveal" data-cat="Lernen" style="--a:#15803d">
-        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/spielvogel-heinz.jpg" aria-label="Cartoon-Video: So funktioniert Spielvogel Heinz"><source src="medien/apps/spielvogel-heinz.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Spielvogel Heinz abspielen"><span></span></button></div>
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/spielvogel-heinz.jpg" aria-label="Cartoon-Video: So funktioniert Spielvogel Heinz"><source src="medien/apps/spielvogel-heinz.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Spielvogel Heinz abspielen"><span></span></button><button class="app-sound" type="button" aria-pressed="false" aria-label="Ton einschalten"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="off" d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
         <div class="app-body">
           <div class="app-meta"><span class="app-cat">Lernen</span><span class="app-n">06</span></div>
           <h3>Spielvogel Heinz</h3>
@@ -534,7 +539,7 @@ footer{padding:40px 0 60px;text-align:center;font-size:14px;color:var(--muted)}
         </div>
       </article>
       <article class="app reveal" data-cat="Lernen" style="--a:#db2777">
-        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/sprechklang.jpg" aria-label="Cartoon-Video: So funktioniert Sprechklang"><source src="medien/apps/sprechklang.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Sprechklang abspielen"><span></span></button></div>
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/sprechklang.jpg" aria-label="Cartoon-Video: So funktioniert Sprechklang"><source src="medien/apps/sprechklang.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Sprechklang abspielen"><span></span></button><button class="app-sound" type="button" aria-pressed="false" aria-label="Ton einschalten"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="off" d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
         <div class="app-body">
           <div class="app-meta"><span class="app-cat">Lernen</span><span class="app-n">07</span></div>
           <h3>Sprechklang</h3>
@@ -544,7 +549,7 @@ footer{padding:40px 0 60px;text-align:center;font-size:14px;color:var(--muted)}
         </div>
       </article>
       <article class="app reveal" data-cat="Alltag" style="--a:#0e9f8e">
-        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/ausflugsschatz.jpg" aria-label="Cartoon-Video: So funktioniert Ausflugsschatz"><source src="medien/apps/ausflugsschatz.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Ausflugsschatz abspielen"><span></span></button></div>
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/ausflugsschatz.jpg" aria-label="Cartoon-Video: So funktioniert Ausflugsschatz"><source src="medien/apps/ausflugsschatz.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Ausflugsschatz abspielen"><span></span></button><button class="app-sound" type="button" aria-pressed="false" aria-label="Ton einschalten"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="off" d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
         <div class="app-body">
           <div class="app-meta"><span class="app-cat">Alltag</span><span class="app-n">08</span></div>
           <h3>Ausflugsschatz</h3>
@@ -554,7 +559,7 @@ footer{padding:40px 0 60px;text-align:center;font-size:14px;color:var(--muted)}
         </div>
       </article>
       <article class="app reveal" data-cat="Lernen" style="--a:#0284c7">
-        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/kiessling-iq.jpg" aria-label="Cartoon-Video: So funktioniert Kießling IQ"><source src="medien/apps/kiessling-iq.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Kießling IQ abspielen"><span></span></button></div>
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/kiessling-iq.jpg" aria-label="Cartoon-Video: So funktioniert Kießling IQ"><source src="medien/apps/kiessling-iq.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Kießling IQ abspielen"><span></span></button><button class="app-sound" type="button" aria-pressed="false" aria-label="Ton einschalten"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="off" d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
         <div class="app-body">
           <div class="app-meta"><span class="app-cat">Lernen</span><span class="app-n">09</span></div>
           <h3>Kießling IQ</h3>
@@ -564,7 +569,7 @@ footer{padding:40px 0 60px;text-align:center;font-size:14px;color:var(--muted)}
         </div>
       </article>
       <article class="app reveal" data-cat="Spiel" style="--a:#b3261e">
-        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/kiessling-dame.jpg" aria-label="Cartoon-Video: So funktioniert Kießling Dame"><source src="medien/apps/kiessling-dame.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Kießling Dame abspielen"><span></span></button></div>
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/kiessling-dame.jpg" aria-label="Cartoon-Video: So funktioniert Kießling Dame"><source src="medien/apps/kiessling-dame.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Kießling Dame abspielen"><span></span></button><button class="app-sound" type="button" aria-pressed="false" aria-label="Ton einschalten"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="off" d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
         <div class="app-body">
           <div class="app-meta"><span class="app-cat">Spiel</span><span class="app-n">10</span></div>
           <h3>Kießling Dame</h3>
@@ -574,7 +579,7 @@ footer{padding:40px 0 60px;text-align:center;font-size:14px;color:var(--muted)}
         </div>
       </article>
       <article class="app reveal" data-cat="Spiel" style="--a:#0ea5e9">
-        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/wolkenhuepfer.jpg" aria-label="Cartoon-Video: So funktioniert Wolkenhüpfer"><source src="medien/apps/wolkenhuepfer.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Wolkenhüpfer abspielen"><span></span></button></div>
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/wolkenhuepfer.jpg" aria-label="Cartoon-Video: So funktioniert Wolkenhüpfer"><source src="medien/apps/wolkenhuepfer.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Wolkenhüpfer abspielen"><span></span></button><button class="app-sound" type="button" aria-pressed="false" aria-label="Ton einschalten"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="off" d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
         <div class="app-body">
           <div class="app-meta"><span class="app-cat">Spiel</span><span class="app-n">11</span></div>
           <h3>Wolkenhüpfer</h3>
@@ -584,7 +589,7 @@ footer{padding:40px 0 60px;text-align:center;font-size:14px;color:var(--muted)}
         </div>
       </article>
       <article class="app reveal" data-cat="Spiel" style="--a:#d97706">
-        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/wuerfelknacker.jpg" aria-label="Cartoon-Video: So funktioniert Würfelknacker"><source src="medien/apps/wuerfelknacker.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Würfelknacker abspielen"><span></span></button></div>
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/wuerfelknacker.jpg" aria-label="Cartoon-Video: So funktioniert Würfelknacker"><source src="medien/apps/wuerfelknacker.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Würfelknacker abspielen"><span></span></button><button class="app-sound" type="button" aria-pressed="false" aria-label="Ton einschalten"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="off" d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
         <div class="app-body">
           <div class="app-meta"><span class="app-cat">Spiel</span><span class="app-n">12</span></div>
           <h3>Würfelknacker</h3>
@@ -594,7 +599,7 @@ footer{padding:40px 0 60px;text-align:center;font-size:14px;color:var(--muted)}
         </div>
       </article>
       <article class="app reveal" data-cat="Spiel" style="--a:#e11d48">
-        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/pfeilklang.jpg" aria-label="Cartoon-Video: So funktioniert Pfeilklang"><source src="medien/apps/pfeilklang.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Pfeilklang abspielen"><span></span></button></div>
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/pfeilklang.jpg" aria-label="Cartoon-Video: So funktioniert Pfeilklang"><source src="medien/apps/pfeilklang.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Pfeilklang abspielen"><span></span></button><button class="app-sound" type="button" aria-pressed="false" aria-label="Ton einschalten"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="off" d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
         <div class="app-body">
           <div class="app-meta"><span class="app-cat">Spiel</span><span class="app-n">13</span></div>
           <h3>Pfeilklang</h3>
@@ -604,7 +609,7 @@ footer{padding:40px 0 60px;text-align:center;font-size:14px;color:var(--muted)}
         </div>
       </article>
       <article class="app reveal" data-cat="Spiel" style="--a:#1f7a4c">
-        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/kiessling-spider.jpg" aria-label="Cartoon-Video: So funktioniert Kießling Spider"><source src="medien/apps/kiessling-spider.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Kießling Spider abspielen"><span></span></button></div>
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/kiessling-spider.jpg" aria-label="Cartoon-Video: So funktioniert Kießling Spider"><source src="medien/apps/kiessling-spider.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Kießling Spider abspielen"><span></span></button><button class="app-sound" type="button" aria-pressed="false" aria-label="Ton einschalten"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="off" d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
         <div class="app-body">
           <div class="app-meta"><span class="app-cat">Spiel</span><span class="app-n">14</span></div>
           <h3>Kießling Spider</h3>
@@ -614,7 +619,7 @@ footer{padding:40px 0 60px;text-align:center;font-size:14px;color:var(--muted)}
         </div>
       </article>
       <article class="app reveal" data-cat="Alltag" style="--a:#4f46e5">
-        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/feedfrei.jpg" aria-label="Cartoon-Video: So funktioniert Feedfrei"><source src="medien/apps/feedfrei.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Feedfrei abspielen"><span></span></button></div>
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/feedfrei.jpg" aria-label="Cartoon-Video: So funktioniert Feedfrei"><source src="medien/apps/feedfrei.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Feedfrei abspielen"><span></span></button><button class="app-sound" type="button" aria-pressed="false" aria-label="Ton einschalten"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="off" d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
         <div class="app-body">
           <div class="app-meta"><span class="app-cat">Alltag</span><span class="app-n">15</span></div>
           <h3>Feedfrei</h3>
@@ -624,7 +629,7 @@ footer{padding:40px 0 60px;text-align:center;font-size:14px;color:var(--muted)}
         </div>
       </article>
       <article class="app reveal" data-cat="Alltag" style="--a:#eab308">
-        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/kiessling-blitz.jpg" aria-label="Cartoon-Video: So funktioniert Kießling Blitz"><source src="medien/apps/kiessling-blitz.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Kießling Blitz abspielen"><span></span></button></div>
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/kiessling-blitz.jpg" aria-label="Cartoon-Video: So funktioniert Kießling Blitz"><source src="medien/apps/kiessling-blitz.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Kießling Blitz abspielen"><span></span></button><button class="app-sound" type="button" aria-pressed="false" aria-label="Ton einschalten"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="off" d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
         <div class="app-body">
           <div class="app-meta"><span class="app-cat">Alltag</span><span class="app-n">16</span></div>
           <h3>Kießling Blitz</h3>
@@ -634,7 +639,7 @@ footer{padding:40px 0 60px;text-align:center;font-size:14px;color:var(--muted)}
         </div>
       </article>
       <article class="app reveal" data-cat="Spiel" style="--a:#ea580c">
-        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/statik-knacker.jpg" aria-label="Cartoon-Video: So funktioniert Statik-Knacker"><source src="medien/apps/statik-knacker.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Statik-Knacker abspielen"><span></span></button></div>
+        <div class="app-vid"><video muted loop playsinline preload="none" poster="medien/apps/statik-knacker.jpg" aria-label="Cartoon-Video: So funktioniert Statik-Knacker"><source src="medien/apps/statik-knacker.mp4" type="video/mp4"></video><button class="app-play" type="button" aria-label="Cartoon zu Statik-Knacker abspielen"><span></span></button><button class="app-sound" type="button" aria-pressed="false" aria-label="Ton einschalten"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="off" d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
         <div class="app-body">
           <div class="app-meta"><span class="app-cat">Spiel</span><span class="app-n">17</span></div>
           <h3>Statik-Knacker</h3>
@@ -1035,7 +1040,11 @@ window.__start1860 = () => { document.getElementById('spiel').scrollIntoView({be
     v.addEventListener('play', () => card.classList.add('playing'));
     v.addEventListener('pause', () => card.classList.remove('playing'));
     card.querySelector('.app-play').addEventListener('click', () => play(card, true));
-    v.addEventListener('click', () => v.paused ? play(card, true) : pause(card, true)); });
+    v.addEventListener('click', () => v.paused ? play(card, true) : pause(card, true));
+    const snd = card.querySelector('.app-sound');
+    snd.addEventListener('click', () => { const on = v.muted;
+      cards.forEach(o => { const ov = o.querySelector('video'), ob = o.querySelector('.app-sound'); ov.muted = true; ob.setAttribute('aria-pressed', 'false'); ob.setAttribute('aria-label', 'Ton einschalten'); });
+      if (on) { v.muted = false; snd.setAttribute('aria-pressed', 'true'); snd.setAttribute('aria-label', 'Ton ausschalten'); if (v.paused) play(card, true); else { v.currentTime = 0; } } }); });
   if (!reduce && 'IntersectionObserver' in window) {
     const io = new IntersectionObserver(es => es.forEach(e => { const card = e.target.closest('.app');
       if (e.isIntersecting && e.intersectionRatio >= .6) { if (card.dataset.user !== 'pause') play(card); } else pause(card); }), { threshold: [0, .6] });
