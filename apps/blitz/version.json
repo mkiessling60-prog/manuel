@@ -1,11 +1,10 @@
 {
-  "versionCode": 10,
-  "versionName": "2.6",
+  "versionCode": 11,
+  "versionName": "2.7",
   "apk": "https://manuelkiessling.de/apps/blitz/kiessling-blitz.apk",
-  "sha256": "60766ec2e8c555cdf1fd505a4348716e6c36e199ced2d6db6e2ee5d45d73276e",
+  "sha256": "04941cab33b26d92915dcc95a55238a2591a3a628e3b7644233cefbd5eb2eb53",
   "notes": [
-    "Sprachbefehle jetzt auch im Hintergrund: Bildschirm aus, Maps offen oder beim Telefonieren",
-    "Dafür in den Einstellungen „Freihändig“ anschalten",
-    "In der Benachrichtigung siehst du „🎤 hört zu“"
+    "Sprachsteuerung mit einem Tipp einschalten: „Ja, einschalten“ und bei Android „Zulassen“",
+    "Sprachbefehle auch im Hintergrund (Bildschirm aus, Maps offen)"
   ]
 }
