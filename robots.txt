@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /teilen.html
 Disallow: /apps/
+Disallow: /medien/shorts/
 
 Sitemap: https://manuelkiessling.de/sitemap.xml
