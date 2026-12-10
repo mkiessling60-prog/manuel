@@ -209,6 +209,13 @@ section{padding-block:clamp(72px,10vw,128px)}
 .st-ki h3{color:var(--patina)}
 @media (max-width:640px){.station{grid-template-columns:1fr;gap:6px}}
 
+.kenntnisse{margin-top:clamp(48px,6vw,72px);padding:clamp(24px,3vw,36px);background:var(--weiss);border:1px solid var(--linie)}
+.kenntnisse h3{font-size:1.3rem;margin-bottom:18px}
+.kenntnisse dl{margin:0;display:grid;gap:14px}
+.kenntnisse dl>div{display:grid;grid-template-columns:220px 1fr;gap:20px}
+.kenntnisse dt{font:650 1rem/1.4 var(--grotesk);font-stretch:90%;color:var(--grau)}
+.kenntnisse dd{margin:0;line-height:1.5}
+@media (max-width:640px){.kenntnisse dl>div{grid-template-columns:1fr;gap:2px}}
 /* ---------- Brücke ---------- */
 .bruecke{width:100%;border-collapse:collapse;font-size:1.05rem}
 .bruecke th{font:700 1rem/1.2 var(--grotesk);font-stretch:90%;text-align:left;padding:0 24px 14px 0;color:var(--grau)}
@@ -272,12 +279,14 @@ footer .transparenz b{color:#d4dde0;font-family:var(--grotesk)}
     <p class="intro">Ich bin Manuel Kießling aus Nördlingen, Dachdecker und Vorarbeiter. Heute baue ich mit KI: <strong>Agenten, automatische Abläufe und 17 eigene Apps.</strong> Mein Ziel ist der Weg zum KI-Manager, gern zuerst über ein Praktikum.</p>
     <div class="knoepfe">
       <a class="knopf voll" href="#projekte">Projekte ansehen</a>
+      <a class="knopf rand" href="lebenslauf-manuel-kiessling.pdf" download>Lebenslauf (PDF)</a>
       <a class="knopf rand" href="mailto:mkiessling60@gmail.com">E-Mail schreiben</a>
     </div>
     <ul class="steckbrief">
       <li><b>26 Jahre</b> Baustelle, davon über 20 als Vorarbeiter</li>
       <li><b>38</b> KI- und Führungskurse</li>
       <li><b>Ziel:</b> KI-Manager (IHK)</li>
+      <li><b>Gesucht:</b> Praktikum in KI oder Digitalisierung, remote oder Raum Nördlingen</li>
     </ul>
   </div>
   <figure class="portrait">
@@ -388,21 +397,6 @@ footer .transparenz b{color:#d4dde0;font-family:var(--grotesk)}
       <button type="button" data-f="Spiel" aria-pressed="false">Spiele <small>7</small></button>
     </div>
     <div class="appraster" id="appraster">
-      <article class="app" data-cat="Lernen">
-        <div class="app-film">
-          <video muted loop playsinline preload="none" poster="medien/apps/johanna-klang.jpg" aria-label="Kurzer Cartoon: so funktioniert Johanna Klang"><source src="medien/apps/johanna-klang.mp4" type="video/mp4"></video>
-          <button class="app-play" type="button" aria-pressed="false"><span class="sr">Cartoon zu Johanna Klang abspielen</span></button>
-          <button class="app-ton" type="button" aria-pressed="false" hidden>Ton an</button>
-        </div>
-        <div class="app-text">
-          <p class="app-kat">Lernen</p>
-          <h3>Johanna Klang</h3>
-          <p class="app-tag">Die Klavierschule für die Hosentasche.</p>
-          <p class="app-idee">Eine Klavierschule zum Mitnehmen: Schritt für Schritt mit Erklärvideo und Tastenvorgabe, vom ersten Ton bis zum Niveau einer richtigen Klavierschule. Läuft auf dem Handy und im Browser am Laptop.</p>
-          <ul class="app-kann"><li>Erklärvideo zu jeder Lektion</li><li>Leuchtende Tasten zeigen den Weg</li><li>Vom ersten Ton bis Fortgeschritten</li></ul>
-          
-        </div>
-      </article>
       <article class="app" data-cat="Alltag">
         <div class="app-film">
           <video muted loop playsinline preload="none" poster="medien/apps/unterhaltslotse.jpg" aria-label="Kurzer Cartoon: so funktioniert Unterhaltslotse"><source src="medien/apps/unterhaltslotse.mp4" type="video/mp4"></video>
@@ -415,6 +409,21 @@ footer .transparenz b{color:#d4dde0;font-family:var(--grotesk)}
           <p class="app-tag">Der Lotse durch Ämter, Tabellen und Paragraphen.</p>
           <p class="app-idee">Beim Thema Unterhalt verliert man schnell den Überblick: Welches Amt, welcher Paragraph, welche Tabelle? Der Unterhaltslotse bündelt alles und rechnet mit Postleitzahl und Kinderdaten direkt los.</p>
           <ul class="app-kann"><li>PLZ und Kinder eingeben, Ergebnis sofort</li><li>Düsseldorfer Tabelle &amp; Paragraphen erklärt</li><li>Ämter, Telefonnummern &amp; Musterschreiben</li></ul>
+          
+        </div>
+      </article>
+      <article class="app" data-cat="Lernen">
+        <div class="app-film">
+          <video muted loop playsinline preload="none" poster="medien/apps/johanna-klang.jpg" aria-label="Kurzer Cartoon: so funktioniert Johanna Klang"><source src="medien/apps/johanna-klang.mp4" type="video/mp4"></video>
+          <button class="app-play" type="button" aria-pressed="false"><span class="sr">Cartoon zu Johanna Klang abspielen</span></button>
+          <button class="app-ton" type="button" aria-pressed="false" hidden>Ton an</button>
+        </div>
+        <div class="app-text">
+          <p class="app-kat">Lernen</p>
+          <h3>Johanna Klang</h3>
+          <p class="app-tag">Die Klavierschule für die Hosentasche.</p>
+          <p class="app-idee">Eine Klavierschule zum Mitnehmen: Schritt für Schritt mit Erklärvideo und Tastenvorgabe, vom ersten Ton bis zum Niveau einer richtigen Klavierschule. Läuft auf dem Handy und im Browser am Laptop.</p>
+          <ul class="app-kann"><li>Erklärvideo zu jeder Lektion</li><li>Leuchtende Tasten zeigen den Weg</li><li>Vom ersten Ton bis Fortgeschritten</li></ul>
           
         </div>
       </article>
@@ -433,34 +442,19 @@ footer .transparenz b{color:#d4dde0;font-family:var(--grotesk)}
           
         </div>
       </article>
-      <article class="app" data-cat="Spiel">
-        <div class="app-film">
-          <video muted loop playsinline preload="none" poster="medien/apps/kiessling-muehle.jpg" aria-label="Kurzer Cartoon: so funktioniert Kießling Mühle"><source src="medien/apps/kiessling-muehle.mp4" type="video/mp4"></video>
-          <button class="app-play" type="button" aria-pressed="false"><span class="sr">Cartoon zu Kießling Mühle abspielen</span></button>
-          <button class="app-ton" type="button" aria-pressed="false" hidden>Ton an</button>
-        </div>
-        <div class="app-text">
-          <p class="app-kat">Spiele</p>
-          <h3>Kießling Mühle</h3>
-          <p class="app-tag">Mühle gegen eine KI, die dich wirklich fordert.</p>
-          <p class="app-idee">Wenn mir langweilig ist, spiele ich gern Mühle. Die Mühle-Spiele im Netz waren mir aber viel zu leicht. Also wollte ich eine KI, die richtig dagegenhält.</p>
-          <ul class="app-kann"><li>4 Stufen bis zum Kießling-Modus</li><li>Starke KI, die echt mitdenkt</li><li>Eigene Musik &amp; eigenes Logo</li></ul>
-          
-        </div>
-      </article>
       <article class="app" data-cat="Alltag">
         <div class="app-film">
-          <video muted loop playsinline preload="none" poster="medien/apps/matchakte.jpg" aria-label="Kurzer Cartoon: so funktioniert Matchakte"><source src="medien/apps/matchakte.mp4" type="video/mp4"></video>
-          <button class="app-play" type="button" aria-pressed="false"><span class="sr">Cartoon zu Matchakte abspielen</span></button>
+          <video muted loop playsinline preload="none" poster="medien/apps/ausflugsschatz.jpg" aria-label="Kurzer Cartoon: so funktioniert Ausflugsschatz"><source src="medien/apps/ausflugsschatz.mp4" type="video/mp4"></video>
+          <button class="app-play" type="button" aria-pressed="false"><span class="sr">Cartoon zu Ausflugsschatz abspielen</span></button>
           <button class="app-ton" type="button" aria-pressed="false" hidden>Ton an</button>
         </div>
         <div class="app-text">
           <p class="app-kat">Alltag</p>
-          <h3>Matchakte</h3>
-          <p class="app-tag">Erst die Akte lesen, dann tippen.</p>
-          <p class="app-idee">Für meine Fußball-Tipps wollte ich nicht jedes Spiel einzeln recherchieren. Die Matchakte zeigt Form, Ausfälle und die wichtigsten Fakten. Mit Freunden gibt es eine Tipprunde gegen die App.</p>
-          <ul class="app-kann"><li>Form, Ausfälle &amp; Fakten zu jedem Spiel</li><li>1. bis 3. Liga plus Europas Top-Ligen</li><li>Tipprunde: wir gegen die App</li></ul>
-          <p class="app-hinweis">Glücksspiel ist erst ab 18 erlaubt und kann süchtig machen.</p>
+          <h3>Ausflugsschatz</h3>
+          <p class="app-tag">Kleine Abenteuer für zwei – unter 100 €.</p>
+          <p class="app-idee">Besondere Ausflüge müssen nicht teuer sein. Die App sammelt Ideen unter 100 € für zwei Personen, passend zur Jahreszeit, und hat ein eigenes Spontan-Feld fürs Ries rund um Nördlingen.</p>
+          <ul class="app-kann"><li>Preise immer für zwei Personen</li><li>Passend zur Jahreszeit: Wellness, Essen, Natur</li><li>Spontan ab Nördlingen: Umkreis wählen</li></ul>
+          
         </div>
       </article>
       <article class="app" data-cat="Lernen">
@@ -493,21 +487,6 @@ footer .transparenz b{color:#d4dde0;font-family:var(--grotesk)}
           
         </div>
       </article>
-      <article class="app" data-cat="Alltag">
-        <div class="app-film">
-          <video muted loop playsinline preload="none" poster="medien/apps/ausflugsschatz.jpg" aria-label="Kurzer Cartoon: so funktioniert Ausflugsschatz"><source src="medien/apps/ausflugsschatz.mp4" type="video/mp4"></video>
-          <button class="app-play" type="button" aria-pressed="false"><span class="sr">Cartoon zu Ausflugsschatz abspielen</span></button>
-          <button class="app-ton" type="button" aria-pressed="false" hidden>Ton an</button>
-        </div>
-        <div class="app-text">
-          <p class="app-kat">Alltag</p>
-          <h3>Ausflugsschatz</h3>
-          <p class="app-tag">Kleine Abenteuer für zwei – unter 100 €.</p>
-          <p class="app-idee">Besondere Ausflüge müssen nicht teuer sein. Die App sammelt Ideen unter 100 € für zwei Personen, passend zur Jahreszeit, und hat ein eigenes Spontan-Feld fürs Ries rund um Nördlingen.</p>
-          <ul class="app-kann"><li>Preise immer für zwei Personen</li><li>Passend zur Jahreszeit: Wellness, Essen, Natur</li><li>Spontan ab Nördlingen: Umkreis wählen</li></ul>
-          
-        </div>
-      </article>
       <article class="app" data-cat="Lernen">
         <div class="app-film">
           <video muted loop playsinline preload="none" poster="medien/apps/kiessling-iq.jpg" aria-label="Kurzer Cartoon: so funktioniert Kießling IQ"><source src="medien/apps/kiessling-iq.mp4" type="video/mp4"></video>
@@ -525,6 +504,21 @@ footer .transparenz b{color:#d4dde0;font-family:var(--grotesk)}
       </article>
       <article class="app" data-cat="Spiel">
         <div class="app-film">
+          <video muted loop playsinline preload="none" poster="medien/apps/kiessling-muehle.jpg" aria-label="Kurzer Cartoon: so funktioniert Kießling Mühle"><source src="medien/apps/kiessling-muehle.mp4" type="video/mp4"></video>
+          <button class="app-play" type="button" aria-pressed="false"><span class="sr">Cartoon zu Kießling Mühle abspielen</span></button>
+          <button class="app-ton" type="button" aria-pressed="false" hidden>Ton an</button>
+        </div>
+        <div class="app-text">
+          <p class="app-kat">Spiele</p>
+          <h3>Kießling Mühle</h3>
+          <p class="app-tag">Mühle gegen eine KI, die dich wirklich fordert.</p>
+          <p class="app-idee">Wenn mir langweilig ist, spiele ich gern Mühle. Die Mühle-Spiele im Netz waren mir aber viel zu leicht. Also wollte ich eine KI, die richtig dagegenhält.</p>
+          <ul class="app-kann"><li>4 Stufen bis zum Kießling-Modus</li><li>Starke KI, die echt mitdenkt</li><li>Eigene Musik &amp; eigenes Logo</li></ul>
+          
+        </div>
+      </article>
+      <article class="app" data-cat="Spiel">
+        <div class="app-film">
           <video muted loop playsinline preload="none" poster="medien/apps/kiessling-dame.jpg" aria-label="Kurzer Cartoon: so funktioniert Kießling Dame"><source src="medien/apps/kiessling-dame.mp4" type="video/mp4"></video>
           <button class="app-play" type="button" aria-pressed="false"><span class="sr">Cartoon zu Kießling Dame abspielen</span></button>
           <button class="app-ton" type="button" aria-pressed="false" hidden>Ton an</button>
@@ -535,6 +529,21 @@ footer .transparenz b{color:#d4dde0;font-family:var(--grotesk)}
           <p class="app-tag">Dame nach bayerischen Regeln – mit Biss.</p>
           <p class="app-idee">Nach der Mühle kam die Dame, und zwar nach den Regeln, wie wir sie in Bayern spielen: Steine ziehen und schlagen nur nach vorn. Mein Vater spielt auch mit, deshalb gibt es rockige Musik dazu.</p>
           <ul class="app-kann"><li>Bayerische Regeln: Steine nur vorwärts</li><li>Gleiche 4 Stufen wie bei der Mühle</li><li>Rockige Musik zu jeder Stufe</li></ul>
+          
+        </div>
+      </article>
+      <article class="app" data-cat="Spiel">
+        <div class="app-film">
+          <video muted loop playsinline preload="none" poster="medien/apps/statik-knacker.jpg" aria-label="Kurzer Cartoon: so funktioniert Statik-Knacker"><source src="medien/apps/statik-knacker.mp4" type="video/mp4"></video>
+          <button class="app-play" type="button" aria-pressed="false"><span class="sr">Cartoon zu Statik-Knacker abspielen</span></button>
+          <button class="app-ton" type="button" aria-pressed="false" hidden>Ton an</button>
+        </div>
+        <div class="app-text">
+          <p class="app-kat">Spiele</p>
+          <h3>Statik-Knacker</h3>
+          <p class="app-tag">Ein Dachdecker weiß, wo die Statik nachgibt.</p>
+          <p class="app-idee">Ein 2D-Comic-Spiel im Stil von Worms: viele Waffen, Gebäude von der Holzhütte bis zur Burg und echte Zerstörungsphysik. Das Konzept habe ich vorher mit einer KI ausgearbeitet.</p>
+          <ul class="app-kann"><li>Von der Holzhütte bis zur Burg</li><li>Physik: Alles kracht zusammen</li><li>Gegner schießen zurück</li></ul>
           
         </div>
       </article>
@@ -615,6 +624,21 @@ footer .transparenz b{color:#d4dde0;font-family:var(--grotesk)}
       </article>
       <article class="app" data-cat="Alltag">
         <div class="app-film">
+          <video muted loop playsinline preload="none" poster="medien/apps/matchakte.jpg" aria-label="Kurzer Cartoon: so funktioniert Matchakte"><source src="medien/apps/matchakte.mp4" type="video/mp4"></video>
+          <button class="app-play" type="button" aria-pressed="false"><span class="sr">Cartoon zu Matchakte abspielen</span></button>
+          <button class="app-ton" type="button" aria-pressed="false" hidden>Ton an</button>
+        </div>
+        <div class="app-text">
+          <p class="app-kat">Alltag</p>
+          <h3>Matchakte</h3>
+          <p class="app-tag">Erst die Akte lesen, dann tippen.</p>
+          <p class="app-idee">Für meine Fußball-Tipps wollte ich nicht jedes Spiel einzeln recherchieren. Die Matchakte zeigt Form, Ausfälle und die wichtigsten Fakten. Mit Freunden gibt es eine Tipprunde gegen die App.</p>
+          <ul class="app-kann"><li>Form, Ausfälle &amp; Fakten zu jedem Spiel</li><li>1. bis 3. Liga plus Europas Top-Ligen</li><li>Tipprunde: wir gegen die App</li></ul>
+          <p class="app-hinweis">Glücksspiel ist erst ab 18 erlaubt und kann süchtig machen.</p>
+        </div>
+      </article>
+      <article class="app" data-cat="Alltag">
+        <div class="app-film">
           <video muted loop playsinline preload="none" poster="medien/apps/kiessling-blitz.jpg" aria-label="Kurzer Cartoon: so funktioniert Kießling Blitz"><source src="medien/apps/kiessling-blitz.mp4" type="video/mp4"></video>
           <button class="app-play" type="button" aria-pressed="false"><span class="sr">Cartoon zu Kießling Blitz abspielen</span></button>
           <button class="app-ton" type="button" aria-pressed="false" hidden>Ton an</button>
@@ -626,21 +650,6 @@ footer .transparenz b{color:#d4dde0;font-family:var(--grotesk)}
           <p class="app-idee">Eine Blitzer-App mit festen und mobilen Blitzern, frühen Warnungen, Sprachansage und Satellitenbild, die auch beim Telefonieren im Hintergrund weiterläuft. Ein paar Bekannte nutzen sie und bekommen Updates automatisch.</p>
           <ul class="app-kann"><li>Feste &amp; mobile Blitzer auf der Karte</li><li>Warnt früh – per Sprachansage</li><li>Läuft im Hintergrund, auch beim Telefonieren</li></ul>
           <p class="app-hinweis">Hinweis: Wer ein Fahrzeug führt, darf in Deutschland während der Fahrt keine Blitzer-Warner nutzen (§ 23 Abs. 1c StVO).</p>
-        </div>
-      </article>
-      <article class="app" data-cat="Spiel">
-        <div class="app-film">
-          <video muted loop playsinline preload="none" poster="medien/apps/statik-knacker.jpg" aria-label="Kurzer Cartoon: so funktioniert Statik-Knacker"><source src="medien/apps/statik-knacker.mp4" type="video/mp4"></video>
-          <button class="app-play" type="button" aria-pressed="false"><span class="sr">Cartoon zu Statik-Knacker abspielen</span></button>
-          <button class="app-ton" type="button" aria-pressed="false" hidden>Ton an</button>
-        </div>
-        <div class="app-text">
-          <p class="app-kat">Spiele</p>
-          <h3>Statik-Knacker</h3>
-          <p class="app-tag">Ein Dachdecker weiß, wo die Statik nachgibt.</p>
-          <p class="app-idee">Ein 2D-Comic-Spiel im Stil von Worms: viele Waffen, Gebäude von der Holzhütte bis zur Burg und echte Zerstörungsphysik. Das Konzept habe ich vorher mit einer KI ausgearbeitet.</p>
-          <ul class="app-kann"><li>Von der Holzhütte bis zur Burg</li><li>Physik: Alles kracht zusammen</li><li>Gegner schießen zurück</li></ul>
-          
         </div>
       </article>
     </div>
@@ -669,6 +678,16 @@ footer .transparenz b{color:#d4dde0;font-family:var(--grotesk)}
       <li class="station st-bau"><p class="st-zeit">01/2003 – 07/2006</p><div><h3>Junggeselle, dann Vorarbeiter</h3><p class="st-ort">Sokolowsky GmbH, Nördlingen</p><p>Kurz nach der Lehre als Vorarbeiter eingesetzt, Baustellen eigenständig geleitet und ausgeführt.</p></div></li>
       <li class="station st-ausb"><p class="st-zeit">09/1999 – 12/2002</p><div><h3>Ausbildung zum Dachdecker</h3><p class="st-ort">Sokolowsky GmbH, Nördlingen</p><p>Abschluss mit der Gesellenprüfung.</p></div></li>
     </ol>
+    <div class="kenntnisse">
+      <h3>Kenntnisse im Überblick</h3>
+      <dl>
+        <div><dt>KI und Automatisierung</dt><dd>KI-Agenten, Prompt Engineering, Workflow-Automatisierung mit n8n, Claude, OpenAI, Microsoft Copilot, Telegram-Bots, GitHub</dd></div>
+        <div><dt>Führung und Organisation</dt><dd>Teamführung, Baustellenkoordination, Personal- und Materialdisposition, Abstimmung mit Bauleitung und Architekten, Arbeitssicherheit</dd></div>
+        <div><dt>Selbstständigkeit</dt><dd>Akquise, Angebote, Kalkulation, Kundenberatung, Abrechnung</dd></div>
+        <div><dt>Handwerk</dt><dd>Steil- und Flachdach, Schiefer, Bitumen- und Flüssigkunststoffabdichtung, Kantarbeiten, Baukran und Hubarbeitsbühnen</dd></div>
+        <div><dt>Sprachen</dt><dd>Deutsch (Muttersprache)</dd></div>
+      </dl>
+    </div>
   </div>
 </section>
 
@@ -717,6 +736,7 @@ footer .transparenz b{color:#d4dde0;font-family:var(--grotesk)}
     <p class="lead">Am liebsten remote oder mit der Bahn gut erreichbar ab Nördlingen. Auch Digitalisierung im Bau und Handwerk interessiert mich sehr. Schreiben Sie mir einfach.</p>
     <div class="kanaele">
       <a class="knopf voll" href="mailto:mkiessling60@gmail.com">mkiessling60@gmail.com</a>
+      <a class="knopf rand" href="lebenslauf-manuel-kiessling.pdf" download>Lebenslauf (PDF)</a>
       <a class="knopf rand" href="tel:+491639768189">0163 9768189</a>
       <a class="knopf rand" href="https://www.linkedin.com/in/manuel-kie%C3%9Fling-58178b43a" target="_blank" rel="noopener">LinkedIn-Profil</a>
     </div>
