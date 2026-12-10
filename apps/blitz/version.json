@@ -1,10 +1,11 @@
 {
-  "versionCode": 11,
-  "versionName": "2.7",
+  "versionCode": 12,
+  "versionName": "2.8",
   "apk": "https://manuelkiessling.de/apps/blitz/kiessling-blitz.apk",
-  "sha256": "04941cab33b26d92915dcc95a55238a2591a3a628e3b7644233cefbd5eb2eb53",
+  "sha256": "f9b4e07c2d038648c7fb2baa8d0ddf216b21eed61f1cd8ad3308c06fe39f8a0a",
   "notes": [
-    "Sprachsteuerung mit einem Tipp einschalten: „Ja, einschalten“ und bei Android „Zulassen“",
-    "Sprachbefehle auch im Hintergrund (Bildschirm aus, Maps offen)"
+    "Mikrofon startet jetzt auch beim Autostart im Auto von selbst",
+    "Schaltet sich wieder ein, falls Android die App neu startet",
+    "Einmal „Über anderen Apps einblenden“ erlauben – die App fragt dich danach"
   ]
 }
