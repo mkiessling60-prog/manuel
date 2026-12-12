@@ -1,11 +1,13 @@
 {
-  "versionCode": 12,
-  "versionName": "2.8",
+  "versionCode": 13,
+  "versionName": "2.9",
   "apk": "https://manuelkiessling.de/apps/blitz/kiessling-blitz.apk",
-  "sha256": "f9b4e07c2d038648c7fb2baa8d0ddf216b21eed61f1cd8ad3308c06fe39f8a0a",
+  "sha256": "6c87757ce2af44dee68e8b41e7c4202a880412abe887c9b6041dac599c825a8c",
   "notes": [
-    "Mikrofon startet jetzt auch beim Autostart im Auto von selbst",
-    "Schaltet sich wieder ein, falls Android die App neu startet",
-    "Einmal „Über anderen Apps einblenden“ erlauben – die App fragt dich danach"
+    "Sprachsteuerung hört nicht mehr auf die eigenen Warnungen",
+    "Freihändig schaltet keine WhatsApp- und Benachrichtigungstöne mehr stumm",
+    "Warnungen auf kurvigen Straßen zuverlässiger",
+    "Auto-Auswahl im Einrichtungs-Assistenten repariert",
+    "Spracherkennung schont den Akku bei Störungen"
   ]
 }
