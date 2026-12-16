@@ -1,13 +1,12 @@
 {
-  "versionCode": 13,
-  "versionName": "2.9",
+  "versionCode": 14,
+  "versionName": "3.0",
   "apk": "https://manuelkiessling.de/apps/blitz/kiessling-blitz.apk",
-  "sha256": "6c87757ce2af44dee68e8b41e7c4202a880412abe887c9b6041dac599c825a8c",
+  "sha256": "57d681313e7c4cac7b078db97a9ec78d5348646aff510a88c3c4b0cdd3f85336",
   "notes": [
-    "Sprachsteuerung hört nicht mehr auf die eigenen Warnungen",
-    "Freihändig schaltet keine WhatsApp- und Benachrichtigungstöne mehr stumm",
-    "Warnungen auf kurvigen Straßen zuverlässiger",
-    "Auto-Auswahl im Einrichtungs-Assistenten repariert",
-    "Spracherkennung schont den Akku bei Störungen"
+    "Abstürze behoben, die je nach Handy im Hintergrund auftreten konnten",
+    "Karte startet von selbst neu, wenn Android sie wegen Speichermangel beendet",
+    "Laden von ganz Deutschland braucht viel weniger Speicher",
+    "Neu: Fehlerbericht – nach einem Absturz kannst du ihn mit einem Tipp an Manuel schicken"
   ]
 }
