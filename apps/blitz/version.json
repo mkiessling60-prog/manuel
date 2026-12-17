@@ -1,12 +1,11 @@
 {
-  "versionCode": 14,
-  "versionName": "3.0",
+  "versionCode": 15,
+  "versionName": "3.1",
   "apk": "https://manuelkiessling.de/apps/blitz/kiessling-blitz.apk",
-  "sha256": "57d681313e7c4cac7b078db97a9ec78d5348646aff510a88c3c4b0cdd3f85336",
+  "sha256": "b493a928a416d5911d399678f9bae06d511ee472d987753cfeb89bcffba7cc7b",
   "notes": [
-    "Abstürze behoben, die je nach Handy im Hintergrund auftreten konnten",
-    "Karte startet von selbst neu, wenn Android sie wegen Speichermangel beendet",
-    "Laden von ganz Deutschland braucht viel weniger Speicher",
-    "Neu: Fehlerbericht – nach einem Absturz kannst du ihn mit einem Tipp an Manuel schicken"
+    "Wenn Android die App im Hintergrund blockiert, zeigt sie jetzt genau, welcher Schalter fehlt",
+    "Weniger Fehlermeldungen bei Samsung und neuem Android",
+    "Mikrofon-Umschaltung im Hintergrund repariert"
   ]
 }
