@@ -1,11 +1,12 @@
 {
-  "versionCode": 15,
-  "versionName": "3.1",
+  "versionCode": 16,
+  "versionName": "3.2",
   "apk": "https://manuelkiessling.de/apps/blitz/kiessling-blitz.apk",
-  "sha256": "b493a928a416d5911d399678f9bae06d511ee472d987753cfeb89bcffba7cc7b",
+  "sha256": "a0105e1ee05059f054dc8cd66a0dd0ad4d063d075d9cd9b4c488836597e53681",
   "notes": [
-    "Wenn Android die App im Hintergrund blockiert, zeigt sie jetzt genau, welcher Schalter fehlt",
-    "Weniger Fehlermeldungen bei Samsung und neuem Android",
-    "Mikrofon-Umschaltung im Hintergrund repariert"
+    "Neu: Verkehrsmeldungen der Autobahn – Staus, Sperrungen und Baustellen mit Ansage",
+    "Blitzer für ganz Deutschland werden alle 14 Tage automatisch aktualisiert – auch im Hintergrund",
+    "Bei „Strecke“ siehst du jetzt auch Staus und Baustellen mit Kilometer",
+    "Sprachbefehl: „Blitz, Verkehr“"
   ]
 }
