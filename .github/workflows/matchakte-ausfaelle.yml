@@ -1,0 +1,41 @@
+name: Matchakte Ausfälle
+
+on:
+  schedule:
+    # täglich 05:17 und 17:17 UTC (06:17 / 18:17 Uhr deutscher Winterzeit)
+    - cron: "17 5,17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: matchakte-ausfaelle
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Ausfallliste von soccernews.com erneuern
+        run: python3 .github/scripts/matchakte_ausfaelle.py
+
+      - name: Commit und Push, falls geändert
+        run: |
+          if git diff --quiet -- apps/matchakte/ausfaelle.json; then
+            echo "Keine Änderung."
+            exit 0
+          fi
+          git config user.name "Manuel Kießling"
+          git config user.email "mkiessling60-prog@users.noreply.github.com"
+          git add apps/matchakte/ausfaelle.json
+          git commit -m "Matchakte: Ausfälle $(TZ=Europe/Berlin date +%d.%m.%Y)"
+          git push origin HEAD:main
