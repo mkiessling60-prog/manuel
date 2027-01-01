@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Annas Tag – App herunterladen</title>
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg:#F5F2EB; --card:#fff; --ink:#24312C; --soft:#6B7771; --line:#E7E2D7; --sage:#4E7F6D; --sage2:#E4EEE9; --sand:#EFBE72; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#171D1B; --card:#212926; --ink:#ECE8DF; --soft:#A2ACA6; --line:#2E3834; --sage:#7FB29E; --sage2:#263832; } }
+  body { margin:0; font-family:system-ui,-apple-system,Roboto,sans-serif; background:var(--bg); color:var(--ink); -webkit-font-smoothing:antialiased; }
+  main { max-width:520px; margin:0 auto; padding:40px 20px 50px; }
+  .head { text-align:center; } .head img { width:112px; height:112px; border-radius:28px; box-shadow:0 12px 30px rgba(62,106,91,.3); }
+  h1 { font-size:30px; margin:18px 0 4px; letter-spacing:-.02em; } .ver { color:var(--soft); font-size:14px; }
+  .lead { text-align:center; color:var(--soft); font-size:16px; line-height:1.5; margin:12px 6px 0; }
+  .dl { display:flex; gap:10px; justify-content:center; align-items:center; margin:26px 0 8px; padding:18px; border-radius:18px; background:var(--sage); color:#fff; font-weight:800; font-size:18px; text-decoration:none; box-shadow:0 8px 22px rgba(62,106,91,.3); }
+  .dl svg { width:22px; height:22px; }
+  .card { background:var(--card); border-radius:18px; padding:18px 20px; margin-top:14px; box-shadow:0 1px 2px rgba(36,49,44,.04),0 4px 16px rgba(36,49,44,.06); }
+  h2 { font-size:16px; margin:0 0 8px; } ol, ul { margin:0; padding-left:20px; color:var(--soft); line-height:1.6; font-size:15px; }
+  .feat { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:4px; }
+  .feat div { background:var(--sage2); color:var(--sage); border-radius:12px; padding:10px 12px; font-size:14px; font-weight:700; }
+  small { color:var(--soft); display:block; text-align:center; margin-top:26px; line-height:1.55; font-size:13px; }
+</style>
+</head>
+<body><main>
+  <div class="head"><img src="icon.png" alt=""><h1>Annas Tag</h1><div class="ver" id="ver">Alltagshelfer für Android</div></div>
+  <p class="lead">Ein ruhiger, fester Tagesablauf, Termine und Erinnerungen, die so lange nachfragen, bis alles erledigt ist.</p>
+  <a class="dl" href="annas-tag.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="m7 10 5 5 5-5"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/></svg>App herunterladen</a>
+  <div class="ver" style="text-align:center">Nur Android · ab Android 8</div>
+  <div class="card"><h2>Neu in dieser Version</h2><ul id="notes"><li>Wird geladen …</li></ul></div>
+  <div class="card"><h2>Das kann die App</h2>
+    <div class="feat"><div>Fester Tagesablauf</div><div>Termine mit Losgeh-Zeit</div><div>Erinnert, bis erledigt</div><div>Mini-Schritte</div><div>Ruhige Musik</div><div>Fokus-Timer</div><div>Widget</div><div>Erfolgstagebuch</div></div>
+  </div>
+  <div class="card"><h2>So installierst du die App</h2>
+    <ol>
+      <li>Oben auf „App herunterladen“ tippen.</li>
+      <li>Die heruntergeladene Datei öffnen und „Installieren“ wählen.</li>
+      <li>Falls Android fragt: Installation aus dieser Quelle erlauben.</li>
+      <li>Ein Update wird einfach über die alte Version installiert. Deine Einträge bleiben erhalten.</li>
+    </ol>
+  </div>
+  <div class="card"><h2>Deine Daten</h2>
+    <ul><li>Alles, was du einträgst, bleibt nur auf deinem Handy.</li>
+    <li>Die App verbindet sich nur mit dieser Seite, um nach neuen Versionen zu schauen. Dabei wird nichts von dir übertragen.</li></ul>
+  </div>
+  <small>Die App meldet sich von selbst, wenn es eine neue Version gibt.<br>Gemacht von <a href="https://manuelkiessling.de/" style="color:inherit">Manuel Kießling</a></small>
+</main>
+<script>
+fetch("version.json?t="+Date.now()).then(r=>r.json()).then(v=>{
+  document.getElementById("ver").textContent="Version "+v.versionName+" · Alltagshelfer für Android";
+  const ul=document.getElementById("notes");ul.innerHTML="";
+  (v.notes||[]).forEach(n=>{const li=document.createElement("li");li.textContent=n;ul.appendChild(li);});
+}).catch(()=>{document.getElementById("notes").innerHTML="<li>Versionshinweise gerade nicht abrufbar.</li>";});
+</script>
+</body>
+</html>
