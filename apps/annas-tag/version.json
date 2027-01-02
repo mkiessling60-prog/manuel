@@ -1,11 +1,13 @@
 {
-  "versionCode": 4,
-  "versionName": "3.1",
+  "versionCode": 5,
+  "versionName": "3.2",
   "apk": "https://manuelkiessling.de/apps/annas-tag/annas-tag.apk",
-  "sha256": "0b12a3e9017043f592cd60e7c60ebdfa15f7a44fa25d8d66b89019d9ad774dc2",
+  "sha256": "5e04c8ec626dc24b7e9074dd0749461157871a3423a494345ba0cc356d7a2341",
   "notes": [
-    "Updates kommen jetzt von selbst: Die App lädt neue Versionen beim Start und installiert sie",
-    "Nach einem Update bleiben alle Einträge erhalten",
-    "Mutmacher, Tagesabschluss, Erfolgstagebuch, Tagesbelohnung und Checklisten"
+    "Neu: „Mir wird's gerade zu viel“ – Erinnerungen pausieren und kurz durchatmen",
+    "Neu: Nachtruhe – nachts keine Erinnerungen an Aufgaben, Termine melden sich trotzdem",
+    "Neu: Termine wiederholen (jede Woche, alle 2 Wochen, jeden Monat)",
+    "Neu: Einkaufsliste mit Spracheingabe und Teilen",
+    "Neu: Erinnerungen auf Wunsch laut vorlesen lassen"
   ]
 }
