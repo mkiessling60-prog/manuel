@@ -1,0 +1,13 @@
+{
+  "versionCode": 5,
+  "versionName": "4.1",
+  "apk": "https://manuelkiessling.de/apps/fotofinder/fotofinder.apk",
+  "sha256": "6ee03bd10d8aa1aa6961a6966c73798302938fa3469f14c9cf2792244f7decef",
+  "notes": [
+    "Neues Erkennungs-Modell (ArcFace): unterscheidet Personen deutlich zuverlässiger",
+    "Schieberegler: Gruppierung live gröber oder feiner stellen",
+    "Allein/Zusammen je Person und eigene Rubrik für Gruppenfotos",
+    "Falsche Fotos lassen sich aus einer Person entfernen",
+    "Updates kommen ab jetzt automatisch in der App"
+  ]
+}
