@@ -1,13 +1,11 @@
 {
-  "versionCode": 3,
-  "versionName": "3.0",
+  "versionCode": 4,
+  "versionName": "3.1",
   "apk": "https://manuelkiessling.de/apps/annas-tag/annas-tag.apk",
-  "sha256": "2bbc8d7173bf3c56d124f74944ade56f0b7c52821b7b45d1f449bc3f851d5fd9",
+  "sha256": "0b12a3e9017043f592cd60e7c60ebdfa15f7a44fa25d8d66b89019d9ad774dc2",
   "notes": [
-    "Neu: Dein Mutmacher – jeden Tag ein freundlicher Satz",
-    "Neu: Tagesabschluss mit Stimmung und drei guten Dingen – dein Erfolgstagebuch",
-    "Neu: Tagesbelohnung, wenn alles geschafft ist",
-    "Neu: Checklisten im Tagesablauf (z. B. Morgenroutine Schritt für Schritt)",
-    "Die App meldet sich jetzt selbst, wenn es eine neue Version gibt"
+    "Updates kommen jetzt von selbst: Die App lädt neue Versionen beim Start und installiert sie",
+    "Nach einem Update bleiben alle Einträge erhalten",
+    "Mutmacher, Tagesabschluss, Erfolgstagebuch, Tagesbelohnung und Checklisten"
   ]
 }
